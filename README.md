@@ -26,7 +26,7 @@ Currently working as an **AI Application Engineer at Sam Houston State Universit
 
 `Git` `GitHub` `Docker` `AWS` `Salesforce` `Claude` `Codex` `ComfyUI`
 
-**Areas of Focus**
+**Areas of Focus** 
 
 - AI Application Development
 - Large Language Models (LLMs)
