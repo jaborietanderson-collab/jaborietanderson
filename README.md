@@ -1,4 +1,4 @@
-# 👋 Hey, I'm Jaborie Anderson
+# 👋 Hello, I'm Jaborie Anderson
 
 ### AI Application Engineer | Software Engineer | AI & Automation Enthusiast
 
