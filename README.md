@@ -82,3 +82,4 @@ I'm always interested in connecting with other developers, engineers, and techno
 ---
 
 *"Building intelligent solutions through software, automation, and emerging technologies."*
+cmd
