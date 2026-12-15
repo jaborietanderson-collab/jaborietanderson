@@ -4,7 +4,7 @@
 
 I'm a Software Engineer with a focus on building intelligent applications, integrating large language models (LLMs), developing AI agents, and automating complex workflows. I enjoy turning ideas into practical software solutions that solve real-world problems.
 
-Currently working as an **AI Application Engineer at Sam Houston State University**, where I design, develop, test, and deploy AI-driven applications and intelligent workflows.
+Currently working as an **AI Application Engineer at Sam Houston State University**, where I design, develop, test, and deploy AI-driven applications and intelligent workflows. 
 
 ---
 
